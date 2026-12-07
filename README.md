@@ -1,2 +1,27 @@
-# student-record-translation-notes
-Offline bilingual notes for student-record translations.
+# Student Record Translation Notes
+
+本工具将常见的中文学籍字段整理成中英对照的纯文本，供人工核对译文。输出会标注「非官方翻译参考」。它不验证学籍信息，也不生成申请材料所需的官方报告。
+
+## 使用
+
+Python 3.10 或更新版本，无需安装依赖。自行创建 UTF-8 输入文件，每行填写一个支持的字段。学校或专业若已有确认过的英语译法，可在原文后加一个 Tab 并填入译文。
+
+```text
+专业：计算机科学与技术
+学历层次：本科
+学习形式：全日制
+```
+
+```sh
+python translation_notes.py input.txt notes.txt
+```
+
+未收录的译法会标记为待人工确认。程序不会覆盖已有文件，处理全程离线。请把自己的输入与输出留在本地，避免提交到 GitHub。
+
+支持的字段：学校名称、院校名称、专业、学历层次、层次、教育类型、学习形式、学制、入学日期、学籍状态、预计毕业日期。
+
+正式英文翻译件请通过[学信网申请在线验证报告](https://www.chsi.com.cn/xlcx/rhsq.jsp)。
+
+## License
+
+见 `LICENSE`。日期格式化帮助函数沿用上游 Apache-2.0 代码，`format_date.py` 标明了修改。
