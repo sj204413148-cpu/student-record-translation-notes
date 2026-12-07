@@ -1,0 +1,20 @@
+# Synthetic example. Copy to configuration.yaml before entering private data.
+output_file_path: output/output.pdf
+name: Sample Student
+sex: 女
+date_of_birth: "2003/01/20"
+ethnic_background: 汉族
+higher_education_institution: 示例大学
+education_level: 本科
+major: 计算机科学与技术
+length_of_program: 4 years
+type_of_education: 普通高等教育
+form_of_learning: 全日制
+start_date: "2022/09/01"
+status_of_student_record: 在籍
+anticipated_graduation_date: "2026/06/30"
+date_of_renewal: "2025/10/16"
+date_of_expiry: "2026/04/16"
+
+translations:
+  higher_education_institution: Sample University
