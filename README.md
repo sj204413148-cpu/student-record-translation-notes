@@ -1,7 +1,7 @@
 # Student Record Translation Notes
 
 将中文学籍字段整理成英文 PDF 或中英对照文本，供核对译文。
-
+在线体验版本https://coach.careerloom.app/record/
 ## 生成英文 PDF
 
 1. 使用 Python 3.10 或更新版本安装依赖。
