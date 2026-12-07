@@ -1,4 +1,4 @@
-"""Translate configured study-record fields into an unofficial English PDF."""
+"""Translate configured study-record fields into an English translation PDF."""
 
 import argparse
 from datetime import datetime
@@ -118,8 +118,6 @@ def draw_margins(canvas, document):
     width, height = A4
     canvas.setFillColor(NAVY)
     canvas.rect(0, height - 6, width, 6, fill=1, stroke=0)
-    canvas.setFont("Helvetica-Bold", 9)
-    canvas.drawString(42, height - 30, "UNOFFICIAL TRANSLATION")
     canvas.setFont("Helvetica", 8)
     canvas.setFillColor(MUTED)
     canvas.drawRightString(width - 42, height - 30, "STUDENT RECORD")
@@ -176,7 +174,7 @@ def write_pdf(output_path, rows):
     try:
         document = SimpleDocTemplate(
             str(temporary_path), pagesize=A4, leftMargin=36, rightMargin=36,
-            topMargin=54, bottomMargin=56, title="Unofficial student record translation",
+            topMargin=54, bottomMargin=56, title="Student record translation",
         )
         document.build(story, onFirstPage=draw_margins, onLaterPages=draw_margins)
         temporary_path.replace(output_path)

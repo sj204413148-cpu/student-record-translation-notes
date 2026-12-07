@@ -1,6 +1,6 @@
 # Student Record Translation Notes
 
-将中文学籍字段整理成英文 PDF 或中英对照文本。PDF 每页均标注 `UNOFFICIAL TRANSLATION`，供核对译文。
+将中文学籍字段整理成英文 PDF 或中英对照文本，供核对译文。
 
 ## 生成英文 PDF
 
